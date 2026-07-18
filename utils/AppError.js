@@ -1,0 +1,1 @@
+class AppError extends Error{constructor(m,c){super(m);this.statusCode=c}};module.exports=AppError;
